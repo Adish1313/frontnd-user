@@ -14,8 +14,6 @@ import { authService } from "../services/authService";
 import { ROUTES, MESSAGES, APP_NAME } from "../constants/constants";
 import { toast } from "react-toastify";
 import { isValidEmail } from "../utils/helpers";
-
-import { useAuthStore } from "../store";
 import OtpVerificationModal from "../components/auth/OtpVerificationModal";
 
 const Register: React.FC = () => {
@@ -160,9 +158,8 @@ const Register: React.FC = () => {
                   name="name"
                   value={formData.name}
                   onChange={handleChange}
-                  className={`w-full pl-12 pr-4 py-3 bg-gray-50 border-2 ${
-                    errors.name ? "border-red-500" : "border-transparent"
-                  } rounded-xl outline-none transition-all focus:bg-white focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10`}
+                  className={`w-full pl-12 pr-4 py-3 bg-gray-50 border-2 ${errors.name ? "border-red-500" : "border-transparent"
+                    } rounded-xl outline-none transition-all focus:bg-white focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10`}
                   placeholder="John Doe"
                 />
               </div>
@@ -186,9 +183,8 @@ const Register: React.FC = () => {
                   name="email"
                   value={formData.email}
                   onChange={handleChange}
-                  className={`w-full pl-12 pr-4 py-3 bg-gray-50 border-2 ${
-                    errors.email ? "border-red-500" : "border-transparent"
-                  } rounded-xl outline-none transition-all focus:bg-white focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10`}
+                  className={`w-full pl-12 pr-4 py-3 bg-gray-50 border-2 ${errors.email ? "border-red-500" : "border-transparent"
+                    } rounded-xl outline-none transition-all focus:bg-white focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10`}
                   placeholder="you@example.com"
                 />
               </div>
@@ -233,9 +229,8 @@ const Register: React.FC = () => {
                   name="password"
                   value={formData.password}
                   onChange={handleChange}
-                  className={`w-full pl-12 pr-12 py-3 bg-gray-50 border-2 ${
-                    errors.password ? "border-red-500" : "border-transparent"
-                  } rounded-xl outline-none transition-all focus:bg-white focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10`}
+                  className={`w-full pl-12 pr-12 py-3 bg-gray-50 border-2 ${errors.password ? "border-red-500" : "border-transparent"
+                    } rounded-xl outline-none transition-all focus:bg-white focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10`}
                   placeholder="••••••••"
                 />
                 <button
@@ -266,11 +261,10 @@ const Register: React.FC = () => {
                   name="confirmPassword"
                   value={formData.confirmPassword}
                   onChange={handleChange}
-                  className={`w-full pl-12 pr-4 py-3 bg-gray-50 border-2 ${
-                    errors.confirmPassword
+                  className={`w-full pl-12 pr-4 py-3 bg-gray-50 border-2 ${errors.confirmPassword
                       ? "border-red-500"
                       : "border-transparent"
-                  } rounded-xl outline-none transition-all focus:bg-white focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10`}
+                    } rounded-xl outline-none transition-all focus:bg-white focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10`}
                   placeholder="••••••••"
                 />
               </div>
